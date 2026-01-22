@@ -171,3 +171,8 @@ if submitted:
         file_name="SCT_분류결과.xlsx",
         mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
     )
+with st.sidebar:
+    st.header("💁‍♀️ 제작자 정보")
+    st.markdown("이 프로그램은 **[위소진]**님이")
+    st.markdown("직접 제작한 자동 분류 도구입니다.")
+    st.info("문의: a1231237@naver.com") # 이메일 주소나 블로그 링크
